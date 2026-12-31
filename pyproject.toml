@@ -1,0 +1,20 @@
+[project]
+name = "jane-street-socrates-learning-skill"
+version = "0.1.0"
+description = "Plans how to teach a skill using Jane Street's Socratic tutor skill"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "mcp>=2.4,<3",
+    "openai>=3.77,<4",
+    "pydantic>=2.14,<3",
+    "python-dotenv>=1.2",
+    "streamlit>=1.69,<2",
+]
+
+[dependency-groups]
+dev = ["pytest>=9.2"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

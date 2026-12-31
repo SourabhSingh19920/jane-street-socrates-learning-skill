@@ -1,0 +1,7 @@
+{
+  "name": "socrates-planner-browser",
+  "private": true,
+  "dependencies": {
+    "@playwright/mcp": "0.0.88"
+  }
+}
